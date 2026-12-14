@@ -79,7 +79,7 @@ public class AdminDAO {
             }
         }
         return list;
-    }
+    } //change
 
     public void resolveReport(int reportId) throws SQLException {
         String sql = "UPDATE reports SET status = 'RESOLVED' WHERE report_id = ?";
